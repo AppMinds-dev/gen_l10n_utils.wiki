@@ -1,6 +1,5 @@
 # 3. Commands
 
-```markdown
 ## Available Commands
 
 - `create-config`: Creates a configuration file in your project root
